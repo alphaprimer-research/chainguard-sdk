@@ -1,0 +1,63 @@
+{
+  "name": "@alphaprimer_research/chainguard",
+  "version": "1.0.0",
+  "description": "Official JavaScript/TypeScript SDK for AlphaPrimer ChainGuard — real-time multi-chain DeFi exploit intelligence. WebSocket streams, historical incidents, on-demand analysis, watchlists, and signed webhooks.",
+  "keywords": [
+    "defi",
+    "security",
+    "exploit-detection",
+    "blockchain",
+    "web3",
+    "websocket",
+    "on-chain",
+    "risk",
+    "alphaprimer",
+    "chainguard"
+  ],
+  "author": "AlphaPrimer Research LLC",
+  "license": "MIT",
+  "homepage": "https://chainguard.alphaprimer.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alphaprimer-research/chainguard-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alphaprimer-research/chainguard-sdk/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.12",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  },
+  "sideEffects": false
+}
