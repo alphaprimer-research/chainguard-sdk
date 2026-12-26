@@ -1,5 +1,11 @@
 # AlphaPrimer ChainGuard — JavaScript / TypeScript SDK
 
+[![npm](https://img.shields.io/npm/v/@alphaprimer_research/chainguard.svg)](https://www.npmjs.com/package/@alphaprimer_research/chainguard)
+[![CI](https://github.com/alphaprimer-research/chainguard-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/alphaprimer-research/chainguard-sdk/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6.svg)](https://www.typescriptlang.org)
+
 Official SDK for **[AlphaPrimer ChainGuard](https://chainguard.alphaprimer.com)** — real-time, multi-chain DeFi exploit intelligence. Detect, verify, and act on on-chain attacks across ten networks through a typed, promise-based client.
 
 - **Real-time WebSocket streams** — Dual-AI verified exploits, raw detections, pre-attack radar, liquidations
