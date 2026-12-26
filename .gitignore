@@ -7,3 +7,6 @@ npm-debug.log*
 .DS_Store
 coverage/
 *.tsbuildinfo
+
+# never commit npm auth token
+.npmrc
